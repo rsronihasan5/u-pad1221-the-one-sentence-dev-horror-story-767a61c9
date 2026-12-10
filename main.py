@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The One-Sentence Dev Horror Story.
 
-Writes a single one-sentence developer horror story (117 characters)
+Writes a single one-sentence developer horror story (134 characters)
 to /output/entry.txt.
 """
 
@@ -9,7 +9,7 @@ import os
 
 STORY = (
     "I typed rm -rf / in the wrong terminal, hit Enter, and watched "
-    "ten years of company backups vanish in eleven seconds."
+    "our only copy of ten years of company backups vanish in eleven seconds."
 )
 
 
